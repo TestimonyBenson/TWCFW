@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* Define our new premium custom fonts */
+@theme {
+  --font-sans: 'Montserrat', sans-serif;
+  --font-serif: 'Cormorant Garamond', serif;
+}
+
+/* Global Brand Palette */
+html {
+  scroll-behavior: smooth;
+  @apply bg-[#FBF9F6] text-[#5D4037] antialiased;
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-[#5D4037];
+  }
+}   
